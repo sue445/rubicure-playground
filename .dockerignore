@@ -1,4 +1,5 @@
 .bundle
+.git
 .github
 spec
 vendor
